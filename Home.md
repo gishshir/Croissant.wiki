@@ -12,6 +12,6 @@ Client-server application - Firefox, Chrome
 
 Demo: http://www.tsadeoapp.info/croissant/Croissant.html#userAndTask
 
-![snapshot](http://www.tsadeo.fr/images/p017_1_00.jpg)
+![snapshot](http://www.tsadeo.fr/snapshot/Croissants.jpg)
 
 Site professionnel: http://www.tsadeo.fr/realiscroissants.html
