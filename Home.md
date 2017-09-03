@@ -9,3 +9,7 @@ Build with
 * HTML5 drag and drop & local storage
 
 Client-server application - Firefox, Chrome 
+
+Demo: http://www.tsadeoapp.info/croissant/Croissant.html#userAndTask
+
+![snapshot](http://www.tsadeo.fr/images/p017_1_00.jpg)
